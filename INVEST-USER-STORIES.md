@@ -7,4 +7,4 @@ T estable
 As a [role], I want [function], so that [value].
 
 Krisna's User Story 
-As a user, I want a deal button, so that I can deal different card each turn. 
+As a user, I want a deal button, so that I can deal four new different card each turn. 
