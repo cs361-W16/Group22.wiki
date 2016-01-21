@@ -8,3 +8,5 @@ As a [role], I want [function], so that [value].
 
 Krisna's User Story 
 As a user, I want a deal button, so that I can deal four new different card each turn. 
+
+As a player, I want a deck, so I can have cards to play with
