@@ -11,5 +11,6 @@ Krisna's User Story **Card:** As a user, I want to have a deal button, so that I
 **Confirmation:** When the deal button clicked, it deal 4 different and unique card each turn. 
 
 Michael: As a player, I want to have a remove feature to clear my selected card.
+As a player I want to have instructions so I know how to play the game
 
 Yizheng's User Story: As a player, I want to be able to click the card on the top of stack when an empty stack exist, so that the card on the top of stack will move to the empty one.
