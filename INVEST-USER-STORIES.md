@@ -15,7 +15,7 @@ As a player I want to have instructions so I know how to play the game
 
 Yizheng's User Story: As a player, I want the card on the top of stack can be moved when an empty stack exist, so that the card on the top of stack will move to the empty one.
 **Conversation:** Card on of the chosen stack will be move if there is an empty stack and the chosen stack is not empty.
-**Confirmation:** Correct card is moved. \n
+**Confirmation:** Correct card is moved.
 As a designer, I want the card on the top of stack can be removed according to the rule of game.
 **Conversation:** The card with smaller rank will be removed if there there are cards on the top of each stack with same suit.
 **Confirmation:** Correct card is removed.
