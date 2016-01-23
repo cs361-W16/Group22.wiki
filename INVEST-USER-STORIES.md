@@ -10,6 +10,6 @@ Krisna's User Story **Card:** As a user, I want to have a deal button, so that I
 **Conversation:** The deal button deal 4 unique card from the 52 cards deck. 
 **Confirmation:** When the deal button clicked, it deal 4 different and unique card each turn. 
 
-As a player, I want a deck, so I can have cards to play with
+Michael: As a player, I want to have a remove feature to clear my selected card.
 
 Yizheng's User Story: As a player, I want to be able to click the card on the top of stack when an empty stack exist, so that the card on the top of stack will move to the empty one.
